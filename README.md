@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Bratanchi/Bratanchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/hero.svg" alt="Bratanchi" width="100%" />
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/socials.svg" alt="Links" width="100%" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com">
+        <img src="assets/card-dots.svg" alt="driftich_dots" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com">
+        <img src="assets/card-nixos.svg" alt="nixos-cfg" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="https://vercel.app" height="165" />
+<img src="https://vercel.app" height="165" />
+
+</div>
