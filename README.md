@@ -25,7 +25,7 @@
 
 <br/>
 
-<img src="https://vercel.app" height="165" />
-<img src="https://vercel.app" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Bratanchi&show_icons=true&hide_border=true&bg_color=1E1B24&title_color=D0BCFF&icon_color=D0BCFF&text_color=F2ECF7&border_radius=26" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bratanchi&layout=compact&hide_border=true&bg_color=1E1B24&title_color=D0BCFF&text_color=F2ECF7&border_radius=26" height="165" />
 
 </div>
